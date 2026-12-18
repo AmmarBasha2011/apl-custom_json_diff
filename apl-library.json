@@ -1,0 +1,20 @@
+{
+  "name": "custom_json_diff",
+  "package": "custom-json-diff",
+  "version": "1.0.0",
+  "title": "مكتبة custom_json_diff للغة APL",
+  "description": "مكتبة custom_json_diff للغة APL. كلمات عربية للغة APL تلف حزمة custom_json_diff.",
+  "entry": "custom_json_diff_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "custom-json-diff"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "custom_json_diff"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-custom_json_diff"
+}
